@@ -1,21 +1,16 @@
-# Hi there, I'm [Your Name] 👋
+# Hi there, I'm Shreyas Jantre👋
 
-I am a **4th-year Computer Engineering student** and an aspiring **Software Engineer** with a passion for building cross-platform mobile applications and exploring the intersection of hardware and software.
+I am a Professional Flutter Developer and Computer Engineering student dedicated to building high-performance, scalable cross-platform mobile applications. With a strong foundation in Core Java and Python, I focus on creating seamless user experiences backed by robust logic.
 
-### 🚀 What I'm working on:
-- 📱 **MyCycle**: A comprehensive bicycle e-commerce mobile app.
-- 💳 **Kredo**: A financial management tool for credit card and cash payments.
-- 🅿️ **Smart Parking System**: An IoT project utilizing ESP32, Ultrasonic, and IR sensors.
+🚀 Featured Projects
+📱 MyCycle: A premium bicycle e-commerce platform built with Flutter, focusing on state management and fluid UI/UX.
 
-### 🛠️ Tech Stack:
-- **Languages:** Java, Dart, C++
-- **Frameworks:** Flutter
-- **IoT & Hardware:** ESP32, Arduino, Sensor Integration
-- **Experience:** 6 months as an Intern in Startup Incubators.
+🛠️ Professional Tech Stack
+- Mobile Development: Flutter, Dart (Advanced State Management, Clean Architecture)
+- Programming Languages: Core Java, Python
+- Tools & Databases: Firebase, Git/GitHub, REST APIs, SQLite, MySQL
+- Experience: 6 months of professional experience as an intern within startup Incubators, helping scale early-stage mobile solutions.
 
 ### 📫 Let's Connect:
-- [LinkedIn](Your-Link-Here)
-- [Portfolio](Your-Link-Here)
-- [Email](mailto:your@email.com)
-
-![Your GitHub Stats](https://github-readme-stats.vercel.app/api?username=yourusername&show_icons=true&theme=radical)
+- [LinkedIn](https://www.linkedin.com/in/shreyas-jantre-870803349/)
+- [Email](mailto:shreyasjantre19@@email.com)
